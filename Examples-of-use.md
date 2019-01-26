@@ -1,4 +1,4 @@
-![kboard "add keys" screen](https://user-images.githubusercontent.com/1978880/51787049-d07fe680-2164-11e9-8b93-b35d958c2168.jpg)
+
 
 `/Italicise Previous!dw,i($0)`
 
@@ -29,3 +29,8 @@ _Warning_: weird unicode characters look cool but break accessibility software, 
 `/bdaysend!birthday,s` - Can also have commands that refer to other command keys you've made'
 
 `/uuid!curl(https://httpbin.org/uuid)` - Can make arbitrary GET requests to URLS
+
+<hr/>
+
+
+<img src="https://user-images.githubusercontent.com/1978880/51787049-d07fe680-2164-11e9-8b93-b35d958c2168.jpg" alt="kboard add keys screen" width=400 />
