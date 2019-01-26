@@ -1,3 +1,4 @@
+![kboard "add keys" screen](https://user-images.githubusercontent.com/1978880/51787049-d07fe680-2164-11e9-8b93-b35d958c2168.jpg)
 
 `/Italicise Previous!dw,i($0)`
 
