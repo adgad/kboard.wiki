@@ -12,7 +12,7 @@ An endpoint that gets a human-sounding tweet for the provided text.
 Prints a random title from the trending posts on AskReddit (can be used with any subreddit)
 
 `/wolfram!ds,curl(https://api.wolframalpha.com/v1/result?appid=<APP_ID>&i=$0)`
-Uses the [Wolfram Short Answers API](https://products.wolframalpha.com/short-answers-api/documentation/) to retrieve answers to anything [Wolfram Alpha](https://www.wolframalpha.com/) can answer. (Requires API key)
+Uses the [Wolfram Short Answers API](https://products.wolframalpha.com/short-answers-api/documentation/) to retrieve answers to anything [Wolfram Alpha](https://www.wolframalpha.com/) can answer. (Requires API key, by registering on the API page. Note - the api key may take a while to be activated!)
 
 `/cat!curl(https://kboard-api.glitch.me/catfact)`
 Outputs a cat fact from a [Cat Fact API](https://alexwohlbruck.github.io/cat-facts/)
